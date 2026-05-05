@@ -1,14 +1,9 @@
+cmake_minimum_required(VERSION 3.5)
 PROJECT(ossim-wms)
 
 INCLUDE(OssimVersion)
 INCLUDE(OssimUtilities)
 INCLUDE(OssimCommonVariables)
-
-IF(NOT APPLE)
-  cmake_minimum_required(VERSION 2.6)
-ELSE(NOT APPLE)
-  cmake_minimum_required(VERSION 2.8)
-ENDIF(NOT APPLE)
 
 find_package(CURL)
 find_package(EXPAT)
